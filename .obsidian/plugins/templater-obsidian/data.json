@@ -1,0 +1,46 @@
+{
+  "command_timeout": 5,
+  "templates_folder": "00_知识库总库/Templates",
+  "templates_pairs": [
+    [
+      "",
+      ""
+    ]
+  ],
+  "trigger_on_file_creation": true,
+  "auto_jump_to_cursor": false,
+  "enable_system_commands": false,
+  "shell_path": "",
+  "user_scripts_folder": "",
+  "enable_folder_templates": true,
+  "folder_templates": [
+    {
+      "folder": "00_知识库总库/工作日志/月度汇总",
+      "template": "00_知识库总库/Templates/Monthly-Summary.md"
+    },
+    {
+      "folder": "00_知识库总库/00_知识问题库/01_问题池",
+      "template": "00_知识库总库/Templates/问题库/00_问题池笔记的模板.md"
+    },
+    {
+      "folder": "00_知识库总库/00_知识问题库/02_活跃探索",
+      "template": "00_知识库总库/Templates/问题库/01_活跃探索笔记的模板.md"
+    }
+  ],
+  "enable_file_templates": false,
+  "file_templates": [
+    {
+      "regex": ".*",
+      "template": ""
+    }
+  ],
+  "syntax_highlighting": true,
+  "syntax_highlighting_mobile": false,
+  "enabled_templates_hotkeys": [
+    ""
+  ],
+  "startup_templates": [
+    ""
+  ],
+  "intellisense_render": 1
+}
